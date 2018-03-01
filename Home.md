@@ -28,4 +28,4 @@
 * Реализовать GUI
 * Написание кроссплатформенного приложения
 ## Архитектура приложения
-[[https://github.com/moevm/gui-1h2018-23/Doc/img/scheme.jpg]]
+[[https://github.com/moevm/gui-1h2018-23/blob/master/Doc/img/scheme.jpg|alt=octocat]]
